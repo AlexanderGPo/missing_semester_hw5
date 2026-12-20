@@ -22,7 +22,7 @@ curl "$url" -i \
             "protocolVersion": "2025-11-25",
             "capabilities": {}
         }
-    }'
+    }' 
 ```
 
 ответ 
@@ -35,6 +35,30 @@ Date: Sun, 20 Dec 2026 18:39:19 GMT
 Keep-Alive: timeout=4
 Proxy-Connection: keep-alive
 Server: uvicorn
+
+{
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+        "capabilities": {
+            "prompts": {
+                "listChanged": false
+            },
+            "resources": {
+                "listChanged": false,
+                "subscribe": false
+            },
+            "tools": {
+                "listChanged": false
+            }
+        },
+        "protocolVersion": "2025-11-25",
+        "serverInfo": {
+            "name": "\u041a\u043b\u0443\u0431\u043d\u043e\u0435 \u0440\u0430\u0441\u043f\u0438\u0441\u0430\u043d\u0438\u0435",
+            "version": "0.1.0"
+        }
+    }
+}
 ```
 
 - `notifications/initialized`: моя команда и HTTP-статус
